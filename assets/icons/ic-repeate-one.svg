@@ -1,0 +1,9 @@
+<svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Repeat arrows -->
+  <path d="M4.17676 6.01996H20.3235C22.2601 6.01996 23.8235 7.58329 23.8235 9.51996V13.3933" stroke="#FDFDFD" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M7.86343 2.33331L4.17676 6.01995L7.86343 9.70666" stroke="#FDFDFD" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M23.8235 21.98H7.67676C5.74009 21.98 4.17676 20.4167 4.17676 18.48V14.6067" stroke="#FDFDFD" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20.1367 25.6667L23.8234 21.98L20.1367 18.2933" stroke="#FDFDFD" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Số 1 ở giữa vòng -->
+  <text x="13.5" y="16" text-anchor="middle" fill="#FDFDFD" font-size="8" font-weight="bold" font-family="Arial, sans-serif">1</text>
+</svg>

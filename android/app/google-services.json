@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "150982219499",
+    "project_id": "let-share-973b9",
+    "storage_bucket": "let-share-973b9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:150982219499:android:ed52bccb32185a39d050ae",
+        "android_client_info": {
+          "package_name": "com.letshare.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPHh_0UndU91romiL1ugw6zlYU6BzEQVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
