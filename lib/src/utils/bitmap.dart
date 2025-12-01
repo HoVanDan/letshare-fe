@@ -28,7 +28,13 @@ class BitmapHelper {
     String path, {
     Size size = const Size(50.0, 50.0),
   }) async {
-    ByteData data = await rootBundle.load(path);
+    ByteData data;
+    try {
+      data = await rootBundle.load(path);
+    } catch (e) {
+      debugPrint('BitmapHelper.fromAssetImage: failed to load asset "$path": $e');
+      return Uint8List(0);
+    }
     Uint8List resizedImageBytes = await _resize(
       data.buffer.asUint8List(),
       size,
@@ -41,13 +47,16 @@ class BitmapHelper {
     String? url, {
     Size size = const Size(50.0, 50.0),
   }) async {
-    if (url == null) {
+    if (url == null) return Uint8List(0);
+    try {
+      File markerImageFile = await DefaultCacheManager().getSingleFile(url);
+      Uint8List markerImageBytes = await markerImageFile.readAsBytes();
+      Uint8List resizedImageBytes = await _resize(markerImageBytes, size);
+      return resizedImageBytes;
+    } catch (e) {
+      debugPrint('BitmapHelper.fromNetworkImage: failed to load "$url": $e');
       return Uint8List(0);
     }
-    File markerImageFile = await DefaultCacheManager().getSingleFile(url);
-    Uint8List markerImageBytes = await markerImageFile.readAsBytes();
-    Uint8List resizedImageBytes = await _resize(markerImageBytes, size);
-    return resizedImageBytes;
   }
 
   /// Create marker's icon from material icons or font awesome icons.
@@ -131,8 +140,19 @@ class BitmapHelper {
     final Path shadowTrianglePath = trianglePath.shift(const Offset(0, 5));
     canvas.drawPath(shadowTrianglePath, shadowPaintTriangle);
 
-    // final assetImage = await fromAssetImage(path, size: size);
-    final assetImage = await fromNetworkImage(path, size: size);
+    Uint8List assetImage = Uint8List(0);
+    // If the path looks like a URL - download. Otherwise try loading as asset first.
+    final isUrl = path.toLowerCase().startsWith('http://') ||
+        path.toLowerCase().startsWith('https://');
+    if (isUrl) {
+      assetImage = await fromNetworkImage(path, size: size);
+    } else {
+      assetImage = await fromAssetImage(path, size: size);
+      // if asset load failed, try network as fallback (handles bare paths that may actually be URLs)
+      if ((assetImage.isEmpty)) {
+        assetImage = await fromNetworkImage(path, size: size);
+      }
+    }
     final image = await decodeImageFromList(assetImage);
     paintImage(
       canvas: canvas,

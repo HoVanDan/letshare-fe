@@ -46,8 +46,7 @@ class OtpPage extends StatelessWidget with MixinBasePage<OtpVM> {
                   20.sizedHeight,
                   Text(
                     'OTP Verification',
-                    style: context.appStyle.display20Bold.copyWith(
-                    ),
+                    style: context.appStyle.display20Bold.copyWith(),
                     textAlign: TextAlign.center,
                   ),
                   4.sizedHeight,
@@ -145,7 +144,7 @@ class OtpPage extends StatelessWidget with MixinBasePage<OtpVM> {
                             }
                           }(),
                           style: context.appStyle.display14Bold.copyWith(
-                            color: AppColor.h1717CA,
+                            color: AppColor.hB8F29E,
                           ),
                           recognizer:
                               TapGestureRecognizer()

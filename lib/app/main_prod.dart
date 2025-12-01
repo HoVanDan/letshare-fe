@@ -11,6 +11,7 @@ import 'package:letshare/firebase_options.dart';
 import 'package:letshare/src/constants/app_base_url.dart';
 import 'package:letshare/src/resources/app_color.dart';
 import 'package:letshare/src/services/local/share_prefs.dart';
+import 'package:letshare/src/services/theme_service.dart';
 import 'package:letshare/src/utils/locator.dart';
 import 'package:provider/provider.dart';
 import 'package:purchases_flutter/purchases_flutter.dart';
@@ -62,6 +63,9 @@ void main() {
 
       // Init shared prefs
       await locator<SharedPrefs>().initialise();
+
+      // Init theme service
+      locator<ThemeService>().initialize();
 
       // Firebase config
       await Firebase.initializeApp(

@@ -9,6 +9,7 @@ import 'package:letshare/src/constants/app_constants.dart';
 import 'package:pretty_dio_logger/pretty_dio_logger.dart';
 import 'package:letshare/src/services/remote/ip_services.dart';
 import 'package:letshare/src/services/remote/utils/api_interceptor.dart';
+import 'package:letshare/src/services/remote/utils/mock_interceptor.dart';
 
 import 'auth_services.dart';
 import 'common_services.dart';
@@ -40,6 +41,10 @@ class ApiClient {
     dio.options.receiveTimeout = const Duration(seconds: 30);
     dio.options.sendTimeout = const Duration(seconds: 30);
     dio.options.headers['Content-Type'] = 'application/json';
+
+    // TODO: MOCK INTERCEPTOR - Thêm interceptor này để bypass API
+    // Set MockInterceptor.USE_MOCK = false trong file mock_interceptor.dart khi có backend thật
+    dio.interceptors.add(MockInterceptor());
 
     dio.interceptors.add(
       PrettyDioLogger(

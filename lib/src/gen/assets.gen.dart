@@ -1129,7 +1129,10 @@ class $AssetsIconsGen {
       const SvgGenImage('assets/icons/ic-heart-01.svg');
 
   /// File path: assets/icons/ic-heart.svg
-  SvgGenImage get icHeart => const SvgGenImage('assets/icons/ic-heart.svg');
+  SvgGenImage get icHeartSvg => const SvgGenImage('assets/icons/ic-heart.svg');
+
+  /// File path: assets/icons/ic_heart.svg
+  SvgGenImage get icHeartSvg_ => const SvgGenImage('assets/icons/ic_heart.svg');
 
   /// File path: assets/icons/ic-home-fill.svg
   SvgGenImage get icHomeFill =>
@@ -1273,9 +1276,19 @@ class $AssetsIconsGen {
   SvgGenImage get icUserSquare =>
       const SvgGenImage('assets/icons/ic-user-square.svg');
 
+  /// File path: assets/icons/ic_arrow_up_right.svg
+  SvgGenImage get icArrowUpRight =>
+      const SvgGenImage('assets/icons/ic_arrow_up_right.svg');
+
+  /// File path: assets/icons/ic_bowling.svg
+  SvgGenImage get icBowling => const SvgGenImage('assets/icons/ic_bowling.svg');
+
   /// File path: assets/icons/ic_call_calling.svg
   SvgGenImage get icCallCalling =>
       const SvgGenImage('assets/icons/ic_call_calling.svg');
+
+  /// File path: assets/icons/ic_chat.svg
+  SvgGenImage get icChat => const SvgGenImage('assets/icons/ic_chat.svg');
 
   /// File path: assets/icons/ic_chevron_down.svg
   SvgGenImage get icChevronDown =>
@@ -1288,6 +1301,10 @@ class $AssetsIconsGen {
   /// File path: assets/icons/ic_close_x.svg
   SvgGenImage get icCloseX => const SvgGenImage('assets/icons/ic_close_x.svg');
 
+  /// File path: assets/icons/ic_controller.svg
+  SvgGenImage get icController =>
+      const SvgGenImage('assets/icons/ic_controller.svg');
+
   /// File path: assets/icons/ic_copy.svg
   SvgGenImage get icCopy => const SvgGenImage('assets/icons/ic_copy.svg');
 
@@ -1296,6 +1313,10 @@ class $AssetsIconsGen {
 
   /// File path: assets/icons/ic_danger.svg
   SvgGenImage get icDanger => const SvgGenImage('assets/icons/ic_danger.svg');
+
+  /// File path: assets/icons/ic_discovery.svg
+  SvgGenImage get icDiscovery =>
+      const SvgGenImage('assets/icons/ic_discovery.svg');
 
   /// File path: assets/icons/ic_edit.svg
   SvgGenImage get icEdit => const SvgGenImage('assets/icons/ic_edit.svg');
@@ -1321,12 +1342,31 @@ class $AssetsIconsGen {
   /// File path: assets/icons/ic_filter.svg
   SvgGenImage get icFilter => const SvgGenImage('assets/icons/ic_filter.svg');
 
+  /// File path: assets/icons/ic_filter_app.svg
+  SvgGenImage get icFilterApp =>
+      const SvgGenImage('assets/icons/ic_filter_app.svg');
+
+  /// File path: assets/icons/ic_fire.svg
+  SvgGenImage get icFire => const SvgGenImage('assets/icons/ic_fire.svg');
+
+  /// File path: assets/icons/ic_grid-2x2.svg
+  SvgGenImage get icGrid2x2 =>
+      const SvgGenImage('assets/icons/ic_grid-2x2.svg');
+
+  /// File path: assets/icons/ic_image_plus.svg
+  SvgGenImage get icImagePlus =>
+      const SvgGenImage('assets/icons/ic_image_plus.svg');
+
   /// File path: assets/icons/ic_info_circle.svg
   SvgGenImage get icInfoCircle =>
       const SvgGenImage('assets/icons/ic_info_circle.svg');
 
   /// File path: assets/icons/ic_left.svg
   SvgGenImage get icLeft => const SvgGenImage('assets/icons/ic_left.svg');
+
+  /// File path: assets/icons/ic_location.svg
+  SvgGenImage get icLocation =>
+      const SvgGenImage('assets/icons/ic_location.svg');
 
   /// File path: assets/icons/ic_male.svg
   SvgGenImage get icMale => const SvgGenImage('assets/icons/ic_male.svg');
@@ -1344,6 +1384,23 @@ class $AssetsIconsGen {
 
   /// File path: assets/icons/ic_search.svg
   SvgGenImage get icSearch => const SvgGenImage('assets/icons/ic_search.svg');
+
+  /// File path: assets/icons/ic_send_message.svg
+  SvgGenImage get icSendMessage =>
+      const SvgGenImage('assets/icons/ic_send_message.svg');
+
+  /// File path: assets/icons/ic_undo.svg
+  SvgGenImage get icUndo => const SvgGenImage('assets/icons/ic_undo.svg');
+
+  /// File path: assets/icons/ic_user.svg
+  SvgGenImage get icUser => const SvgGenImage('assets/icons/ic_user.svg');
+
+  /// File path: assets/icons/ic_users_round.svg
+  SvgGenImage get icUsersRound =>
+      const SvgGenImage('assets/icons/ic_users_round.svg');
+
+  /// File path: assets/icons/ic_x.svg
+  SvgGenImage get icX => const SvgGenImage('assets/icons/ic_x.svg');
 
   /// File path: assets/icons/icon_ES.png
   AssetGenImage get iconES => const AssetGenImage('assets/icons/icon_ES.png');
@@ -1381,7 +1438,8 @@ class $AssetsIconsGen {
     icGlobal,
     icGoogle,
     icHeart01,
-    icHeart,
+    icHeartSvg,
+    icHeartSvg_,
     icHomeFill,
     icHome,
     icHuobiToken,
@@ -1422,13 +1480,18 @@ class $AssetsIconsGen {
     icTree,
     icUserAdd,
     icUserSquare,
+    icArrowUpRight,
+    icBowling,
     icCallCalling,
+    icChat,
     icChevronDown,
     icCircleLight,
     icCloseX,
+    icController,
     icCopy,
     icCrown1,
     icDanger,
+    icDiscovery,
     icEdit,
     icElement4,
     icEye,
@@ -1436,13 +1499,23 @@ class $AssetsIconsGen {
     icFacebook,
     icFemale,
     icFilter,
+    icFilterApp,
+    icFire,
+    icGrid2x2,
+    icImagePlus,
     icInfoCircle,
     icLeft,
+    icLocation,
     icMale,
     icMessages2,
     icMore,
     icMoreCircle,
     icSearch,
+    icSendMessage,
+    icUndo,
+    icUser,
+    icUsersRound,
+    icX,
     iconES,
     iconFR,
     iconUK,
@@ -1453,12 +1526,47 @@ class $AssetsIconsGen {
 class $AssetsImagesGen {
   const $AssetsImagesGen();
 
+  /// File path: assets/images/action.jpg
+  AssetGenImage get action => const AssetGenImage('assets/images/action.jpg');
+
+  /// File path: assets/images/background_chat.png
+  AssetGenImage get backgroundChat =>
+      const AssetGenImage('assets/images/background_chat.png');
+
+  /// File path: assets/images/background_onboarding.png
+  AssetGenImage get backgroundOnboarding =>
+      const AssetGenImage('assets/images/background_onboarding.png');
+
   /// File path: assets/images/bg-signin.png
   AssetGenImage get bgSignin =>
       const AssetGenImage('assets/images/bg-signin.png');
 
+  /// File path: assets/images/bg_discovery.png
+  AssetGenImage get bgDiscovery =>
+      const AssetGenImage('assets/images/bg_discovery.png');
+
+  /// File path: assets/images/chest.png
+  AssetGenImage get chest => const AssetGenImage('assets/images/chest.png');
+
+  /// File path: assets/images/splash_image.png
+  AssetGenImage get splashImage =>
+      const AssetGenImage('assets/images/splash_image.png');
+
+  /// File path: assets/images/upgrade_card.png
+  AssetGenImage get upgradeCard =>
+      const AssetGenImage('assets/images/upgrade_card.png');
+
   /// List of all assets
-  List<AssetGenImage> get values => [bgSignin];
+  List<AssetGenImage> get values => [
+    action,
+    backgroundChat,
+    backgroundOnboarding,
+    bgSignin,
+    bgDiscovery,
+    chest,
+    splashImage,
+    upgradeCard,
+  ];
 }
 
 class $AssetsLogosGen {
@@ -1476,8 +1584,21 @@ class $AssetsLogosGen {
   AssetGenImage get icAppStg =>
       const AssetGenImage('assets/logos/ic_app_stg.png');
 
+  /// File path: assets/logos/logo_app.png
+  AssetGenImage get logoApp => const AssetGenImage('assets/logos/logo_app.png');
+
   /// List of all assets
-  List<AssetGenImage> get values => [icAppDev, icAppProd, icAppStg];
+  List<AssetGenImage> get values => [icAppDev, icAppProd, icAppStg, logoApp];
+}
+
+class $AssetsVideosGen {
+  const $AssetsVideosGen();
+
+  /// File path: assets/videos/splash_load.mp4
+  String get splashLoad => 'assets/videos/splash_load.mp4';
+
+  /// List of all assets
+  List<String> get values => [splashLoad];
 }
 
 class AppAsset {
@@ -1487,6 +1608,7 @@ class AppAsset {
   static const $AssetsIconsGen icons = $AssetsIconsGen();
   static const $AssetsImagesGen images = $AssetsImagesGen();
   static const $AssetsLogosGen logos = $AssetsLogosGen();
+  static const $AssetsVideosGen videos = $AssetsVideosGen();
 }
 
 class AssetGenImage {

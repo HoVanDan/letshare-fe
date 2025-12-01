@@ -42,4 +42,21 @@ class AppConstants {
   /// location lat, lng
   static const double lat = 48.875744;
   static const double lng = 2.359109;
+
+  /// UI Spacing Constants
+  static const double horizontalPadding = 16.0;
+  static const double verticalPadding = 16.0;
+  static const double cardPadding = 16.0;
+  static const double itemSpacing = 12.0;
+  static const double sectionSpacing = 24.0;
+  static const double largeSectionSpacing = 32.0;
+  static const double xlargeSectionSpacing = 40.0;
+
+  /// Bottom Sheet Constants
+  static const double bottomSheetTopPosition = 55.0;
+  static const double bottomSheetShadowPosition = 45.0;
+  static const double bottomSheetShadowHeight = 94.0;
+  static const double bottomSheetBorderRadius = 15.0;
+  static const double bottomSheetHeaderHeight = 60.0;
+  static const double closeButtonSize = 32.0;
 }

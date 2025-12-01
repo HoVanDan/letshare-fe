@@ -48,7 +48,7 @@ class AppStyle {
   static const TextStyle display24Bold = TextStyle(
     color: AppColor.coolgray100,
     fontSize: 24.0,
-    fontWeight: FontWeight.w500,
+    fontWeight: FontWeight.w700,
   );
   static const TextStyle display24Regular = TextStyle(
     color: AppColor.coolgray100,

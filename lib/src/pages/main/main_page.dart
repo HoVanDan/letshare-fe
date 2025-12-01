@@ -15,12 +15,7 @@ class MainPage extends StatelessWidget with MixinBasePage<MainVM> {
     return builder(
       () => AutoTabsRouter.pageView(
         physics: const NeverScrollableScrollPhysics(),
-        routes: [
-          HomeRoute(),
-          HomeRoute(),
-          HomeRoute(),
-          ProfileRoute(),
-        ],
+        routes: [ProfileRoute(), DiscoveryRoute(), ListChatRoute()],
         builder: (context, child, pageController) {
           final tabsRouter = context.tabsRouter;
 

@@ -28,7 +28,7 @@ class RichTextBottom extends StatelessWidget {
             TextSpan(
               text: text,
               style: context.appStyle.display14Bold.copyWith(
-                color: AppColor.h1717CA,
+                color: AppColor.hB8F29E,
               ),
               recognizer:
                   TapGestureRecognizer()

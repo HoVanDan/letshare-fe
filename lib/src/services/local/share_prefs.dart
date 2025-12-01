@@ -7,6 +7,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 class SharedPrefs {
   static const String localeKey = 'locale';
   static const String themeKey = 'theme';
+  static const String chatThemesKey = 'chatThemes'; // Map of chatId -> theme
   static const String accessTokenKey = 'accessToken';
   static const String refreshTokenKey = 'refreshToken';
   static const String appUserKey = 'appUser';
@@ -36,6 +37,10 @@ class SharedPrefs {
 
   set theme(ThemeMode mode) =>
       _prefs?.setString(themeKey, mode.toString().split('.').last);
+
+  String? get chatThemes => _prefs?.getString(chatThemesKey);
+  set chatThemes(String? themesJson) =>
+      _prefs?.setString(chatThemesKey, themesJson ?? '{}');
 
   String? get accessToken {
     if (_prefs?.containsKey(accessTokenKey) ?? false) {

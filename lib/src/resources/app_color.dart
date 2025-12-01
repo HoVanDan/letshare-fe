@@ -9,19 +9,22 @@ class AppColor {
   static const secondaryText = Color(0xFF94A3B8); //
   static const white = Color(0xFFFFFFFF);
   static const black = Color(0xFF181818);
+  static const coolgray5 = Color(0xFFF9FAFB);
   static const coolgray10 = Color(0xFFF7F8F9);
   static const coolgray20 = Color(0xFFCCCCCC); //
   static const coolgray30 = Color(0xFFB3B3B3); //
   static const coolgray40 = Color(0xFF5A5A5A);
+  static const coolgray50 = Color(0xFF64748B);
   static const coolgray60 = Color(0xFF666666); //
   static const coolgray80 = Color(0xFF4D4D4D);
   static const coolgray100 = Color(0xFF383B3F);
   static const primary10 = Color(0xFFD2D7F9); //
   static const primary20 = Color(0xFF0C2331);
+  static const primary30 = Color(0xFF0F172A);
   static const primary40 = Color(0xFF7886ED); //
   static const primary60 = Color(0xFF7F7FA6);
   static const primary80 = Color(0xFF383B3F);
-  static const primary100 = Color(0xFF8FE76E); //
+  static const primary100 = Color(0xFF45B931); //
   static const secondary10 = Color(0xFFFEF4F2);
   static const secondary20 = Color(0xFFF1EDE0);
   static const secondary30 = Color(0xFF466FAB);
@@ -73,7 +76,20 @@ class AppColor {
   static const dBorder = Color(0xFF292865);
 
   // CUSTOM COLORS
-  static const h1717CA = Color(0xFF1717CA); //
+  static const orange_6 = Color(0xFFFE5811); //
+  static const green_5 = Color(0xFFB8F29E); //
+  static const purple_5 = Color(0xFFE19AD9); //
+  static const red_5 = Color(0xFFFF6464); //
+  static const primaryDefault = Color(0xFF8FE76E); //
+  static const hF3F4F6 = Color(0xFFF3F4F6);
+  static const hE2E8F0 = Color(0xFFE2E8F0);
+  static const hCBD5E1 = Color(0xFFCBD5E1);
+  static const h111927 = Color(0xFF111927);
+  static const h334155 = Color(0xFF334155);
+  static const h64748B = Color(0xFF64748B);
+  static const h084C2E = Color(0xFF084C2E);
+  static const h45B931 = Color(0xFF45B931);
+  static const hB8F29E = Color(0xFFB8F29E); //
   static const hF9F9F9 = Color(0xFFF9F9F9); //
   static const h063AD5 = Color(0xFF063AD5); //
   static const h6B3DEF = Color(0xFF6B3DEF); //

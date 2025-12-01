@@ -16,6 +16,10 @@
     <!-- Permission to foreground service -->
     <uses-permission android:name="android.permission.WAKE_LOCK"/>
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+
+    <!-- Permission for location -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
          
     <application
         android:label="let_share"
@@ -48,6 +52,10 @@
         <meta-data
             android:name="com.google.firebase.messaging.default_notification_channel_id"
             android:value="high_importance_channel" />
+        <!-- Google Maps API Key -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyBxbfHBuWwCbTCFDAk3Yqa2E5QLgARN0HY" />
     </application>
     
     <queries>

@@ -1,7 +1,6 @@
 import 'package:letshare/src/resources/app_style.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:letshare/src/gen/fonts.gen.dart';
 import 'package:letshare/src/resources/app_color.dart';
 import 'package:letshare/src/resources/app_color_scheme.dart';
 import 'package:letshare/src/resources/app_style_scheme.dart';
@@ -34,7 +33,7 @@ class AppTheme {
       cursorColor: AppColor.primaryText,
       selectionHandleColor: AppColor.primaryText.withValues(alpha: 0.5),
     ),
-    fontFamily: FontFamily.poppins,
+    fontFamily: 'Satoshi',
     extensions: <ThemeExtension<dynamic>>[
       AppColorScheme(
         primaryText: AppColor.primaryText,
@@ -124,7 +123,7 @@ class AppTheme {
         ),
       ),
     ),
-    dialogTheme: DialogTheme(
+    dialogTheme: DialogThemeData(
       backgroundColor: AppColor.white,
       elevation: 0.0,
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16.0)),
@@ -156,7 +155,7 @@ class AppTheme {
       cursorColor: AppColor.primary100,
       selectionHandleColor: AppColor.primary100.withValues(alpha: 0.5),
     ),
-    fontFamily: FontFamily.poppins,
+    fontFamily: 'Satoshi',
     extensions: <ThemeExtension<dynamic>>[
       AppColorScheme(
         primaryText: AppColor.dPrimaryText,
@@ -272,7 +271,7 @@ class AppTheme {
         ),
       ),
     ),
-    dialogTheme: DialogTheme(
+    dialogTheme: DialogThemeData(
       backgroundColor: AppColor.black,
       elevation: 0.0,
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16.0)),

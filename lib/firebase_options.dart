@@ -50,20 +50,19 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBPHh_0UndU91romiL1ugw6zlYU6BzEQVg',
-    appId: '1:150982219499:android:ed52bccb32185a39d050ae',
-    messagingSenderId: '150982219499',
-    projectId: 'let-share-973b9',
-    storageBucket: 'let-share-973b9.firebasestorage.app',
+    apiKey: 'AIzaSyDHskNM8IJRs828GAdFCSqHTnUw_QDSe4g',
+    appId: '1:958400236944:android:3fb7a434a179d55716b715',
+    messagingSenderId: '958400236944',
+    projectId: 'letshare-44ba2',
+    storageBucket: 'letshare-44ba2.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyCu9KaEVL1f_xpQFTenx65EvQ8VKUIFNow',
-    appId: '1:150982219499:ios:8a90a02570e9512bd050ae',
-    messagingSenderId: '150982219499',
-    projectId: 'let-share-973b9',
-    storageBucket: 'let-share-973b9.firebasestorage.app',
+    apiKey: 'AIzaSyCePIFHSUMJAA3i2wzvK1eFOpWormCR3h4',
+    appId: '1:958400236944:ios:1add643cf0a4a55516b715',
+    messagingSenderId: '958400236944',
+    projectId: 'letshare-44ba2',
+    storageBucket: 'letshare-44ba2.firebasestorage.app',
     iosBundleId: 'com.letshare.app',
   );
-
 }

@@ -103,8 +103,9 @@ class SigninPage extends StatelessWidget with MixinBasePage<SigninVM> {
                               alignment: Alignment.centerRight,
                               child: Text(
                                 'Forgot password',
-                                style: context.appStyle.display14Bold
-                                    .copyWith(color: AppColor.h1717CA),
+                                style: context.appStyle.display14Bold.copyWith(
+                                  color: AppColor.hB8F29E,
+                                ),
                               ),
                             ),
                           ),
