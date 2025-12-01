@@ -46,3 +46,12 @@ app.*.map.json
 
 # FVM Version Cache
 .fvm/
+
+.env
+.env.dev
+android/app/google-services.json
+android/app/src/development/google-services.json
+ios/Runner/GoogleService-Info.plist
+firebase.json
+devtools_options.yaml
+assets/videos/
